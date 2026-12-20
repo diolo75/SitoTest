@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f3ed">
+    <meta
+      name="description"
+      content="Un nuovo spazio sta prendendo forma. Torna a trovarci presto."
+    >
+    <title>Un nuovo spazio sta prendendo forma</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+        background: #f5f3ed;
+        color: #172521;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+      }
+
+      main {
+        position: relative;
+        display: grid;
+        min-height: 100svh;
+        overflow: hidden;
+        align-items: center;
+        padding: clamp(2rem, 6vw, 5.5rem);
+      }
+
+      .grain {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        opacity: 0.18;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+      }
+
+      .glow {
+        position: absolute;
+        top: 50%;
+        left: 71%;
+        width: min(58vw, 46rem);
+        aspect-ratio: 1;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgb(191 213 155 / 38%), rgb(191 213 155 / 0%) 68%);
+        transform: translate(-50%, -50%);
+      }
+
+      .content {
+        position: relative;
+        width: min(100%, 78rem);
+        margin: 0 auto;
+      }
+
+      .eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        margin: 0 0 clamp(3rem, 8vh, 5.75rem);
+        color: #58665d;
+        font-size: 0.76rem;
+        font-weight: 650;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::before {
+        width: 0.5rem;
+        height: 0.5rem;
+        border-radius: 50%;
+        background: #91ae65;
+        content: "";
+      }
+
+      h1 {
+        max-width: 12ch;
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(3.75rem, 10.2vw, 9.5rem);
+        font-weight: 400;
+        letter-spacing: -0.075em;
+        line-height: 0.94;
+      }
+
+      h1 span {
+        color: #718b54;
+        font-style: italic;
+        font-weight: 400;
+      }
+
+      .intro {
+        max-width: 32rem;
+        margin: clamp(1.75rem, 4vw, 3rem) 0 0;
+        color: #58665d;
+        font-size: clamp(1rem, 1.6vw, 1.2rem);
+        line-height: 1.75;
+      }
+
+      .footer {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-top: clamp(3rem, 9vh, 6rem);
+        color: #788078;
+        font-size: 0.8rem;
+        letter-spacing: 0.03em;
+      }
+
+      .footer::before {
+        width: 2rem;
+        height: 1px;
+        background: #aab0a6;
+        content: "";
+      }
+
+      @media (max-width: 600px) {
+        main {
+          padding: 2rem 1.5rem;
+        }
+
+        .glow {
+          top: 33%;
+          left: 88%;
+          width: 110vw;
+        }
+
+        .eyebrow {
+          margin-bottom: 4.5rem;
+          font-size: 0.68rem;
+        }
+
+        h1 {
+          font-size: clamp(3.5rem, 16vw, 6rem);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="glow" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+      <section class="content" aria-labelledby="page-title">
+        <p class="eyebrow">Un nuovo inizio</p>
+        <h1 id="page-title">Qualcosa di bello sta <span>prendendo forma.</span></h1>
+        <p class="intro">
+          Questo spazio è in costruzione. Stiamo preparando qualcosa di nuovo:
+          torna a trovarci presto.
+        </p>
+        <p class="footer">A presto</p>
+      </section>
+    </main>
+  </body>
+</html>
